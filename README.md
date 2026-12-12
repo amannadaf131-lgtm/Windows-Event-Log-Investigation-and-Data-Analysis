@@ -8,12 +8,11 @@ The project uses a **synthetic Windows Event Log dataset** for educational and p
 
 ## Student Information
 
-- **Student Name:** Aman Nadaf
-- **Programme:** [Enter Your Programme Name]
-- **Project Title:** Windows Event Log Investigation and Data Analysis
-- **Dataset Type:** Synthetic Dataset
-- **Tools Used:** Microsoft Excel, CSV, GitHub and AI-assisted learning
-- **Submission Date:** 12 December 2026
+- Student Name: Aman Nadaf
+- Programme:[Windows Event Log Investigation and Data Analysis]
+- Project Title: Windows Event Log Investigation and Data Analysis
+- Dataset Type: Synthetic Dataset
+- Tools Used: Microsoft Excel, CSV, GitHub and AI-assisted learning
 
 ## Project Objectives
 
@@ -170,10 +169,3 @@ This project provided practical knowledge of Windows Event Log Investigation and
 The project demonstrates how event log analysis can support system monitoring, troubleshooting and cybersecurity investigations.
 
 **Dataset Disclaimer:** This project uses synthetic educational data. It does not represent actual Windows Event Viewer exports or verified activity from a real computer. The results are intended for learning and demonstration purposes only.
-
-## References
-
-- Microsoft Learn – https://learn.microsoft.com/
-- Windows Event Log Documentation – https://learn.microsoft.com/en-us/windows/win32/wes/windows-event-log
-- Microsoft Excel – https://www.microsoft.com/microsoft-365/excel
-- GitHub Documentation – https://docs.github.com/
